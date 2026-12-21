@@ -1,0 +1,50 @@
+name: Quality checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check Node.js host syntax
+        run: |
+          node --check Host/node/server.mjs
+          node --check Host/directory/server.mjs
+      - name: Check embedded client JavaScript
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+
+          class Scripts(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.current = None
+                  self.items = []
+              def handle_starttag(self, tag, attrs):
+                  if tag == "script" and not dict(attrs).get("src"):
+                      self.current = []
+              def handle_data(self, data):
+                  if self.current is not None:
+                      self.current.append(data)
+              def handle_endtag(self, tag):
+                  if tag == "script" and self.current is not None:
+                      self.items.append("".join(self.current))
+                      self.current = None
+
+          for path in ("Client/BP1P.html", "Client/BP1P.template.html"):
+              parser = Scripts()
+              parser.feed(Path(path).read_text(encoding="utf-8"))
+              for number, script in enumerate(parser.items):
+                  Path(f"/tmp/{Path(path).stem}-{number}.js").write_text(script, encoding="utf-8")
+          PY
+          find /tmp -maxdepth 1 -name 'BP1P*.js' -print0 | xargs -0 -r -n1 node --check

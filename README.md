@@ -1,4 +1,4 @@
-# Blade Protocol One Proxy (BP1P)
+# BladeProtocolOneProxy (BP1P)
 
 <div align="center">
 
@@ -10,7 +10,7 @@
 
 ---
 
-AA portable browser client and trusted-node proxy system for publishing approved upstream web applications through a signed directory.
+A portable browser client and trusted-node proxy system for publishing approved upstream web applications through a signed directory.
 
 ## What the user gets
 
@@ -66,10 +66,12 @@ For a public deployment, use `Tools/PAIR-CLIENT.cmd` to bake the public Director
 
 ---
 
+---
+
 <div align="center">
 
-**A Fading Blade project**
+**FADING BLADE · SOFTWARE**
 
-[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+[Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
 </div>

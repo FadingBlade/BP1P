@@ -1,4 +1,4 @@
-# BladeProtocolOneProxy (BP1P)
+# BladeProtocolOneProxy
 
 <div align="center">
 

@@ -68,13 +68,9 @@ For a public deployment, use `Tools/PAIR-CLIENT.cmd` to bake the public Director
 
 ---
 
-<div align="center">
 
-**FADINGBLADE · SOFTWARE**
 
-[Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
-
-</div>
+---
 
 ---
 

@@ -1,4 +1,4 @@
-# BP1P 1.0
+# Blade Protocol One Proxy (BP1P)
 
 <div align="center">
 
@@ -10,7 +10,7 @@
 
 ---
 
-BP1P is a proxy-oriented client + trusted-node stack.
+A portable browser client and trusted-node proxy system for publishing approved upstream web applications through a signed directory.
 
 ## What the user gets
 
@@ -58,17 +58,9 @@ Anyone can operate a node, but only directory-approved nodes appear in the signe
 
 For a public deployment, use `Tools/PAIR-CLIENT.cmd` to bake the public Directory URL and key into the distributable `BP1P.html`.
 
-
 ---
 
-<div align="center">
-
-**A Fading Blade project**
-
-[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
-
-</div>
-
+---
 
 ---
 

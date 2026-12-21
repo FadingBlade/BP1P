@@ -62,18 +62,6 @@ For a public deployment, use `Tools/PAIR-CLIENT.cmd` to bake the public Director
 
 ---
 
----
-
----
-
----
-
-
-
----
-
----
-
 <div align="center">
 
 **FADINGBLADE · SOFTWARE**

@@ -10,7 +10,7 @@
 
 ---
 
-A portable browser client and trusted-node proxy system for publishing approved upstream web applications through a signed directory.
+AA portable browser client and trusted-node proxy system for publishing approved upstream web applications through a signed directory.
 
 ## What the user gets
 
@@ -57,6 +57,8 @@ The session ID lives in the proxy path rather than relying on third-party iframe
 Anyone can operate a node, but only directory-approved nodes appear in the signed manifest. The client verifies the manifest using its paired Ed25519 directory public key.
 
 For a public deployment, use `Tools/PAIR-CLIENT.cmd` to bake the public Directory URL and key into the distributable `BP1P.html`.
+
+---
 
 ---
 

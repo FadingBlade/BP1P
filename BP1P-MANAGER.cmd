@@ -4,7 +4,7 @@ cd /d "%~dp0"
 :menu
 cls
 echo ========================================
-echo             BP1P Manager 1.0
+echo             Blade Protocol One Proxy Manager 1.0
 echo ========================================
 echo.
 echo  1. FIRST SETUP       - build everything and open it

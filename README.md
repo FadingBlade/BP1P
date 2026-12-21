@@ -10,6 +10,16 @@
 
 ---
 
+<div align="center">
+
+**FADING BLADE · SOFTWARE**
+
+[Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BP1P) · [Report an issue](https://github.com/FadingBlade/BP1P/issues)
+
+</div>
+
+---
+
 BP1P is a proxy-oriented client + trusted-node stack.
 
 ## What the user gets
@@ -57,6 +67,17 @@ The session ID lives in the proxy path rather than relying on third-party iframe
 Anyone can operate a node, but only directory-approved nodes appear in the signed manifest. The client verifies the manifest using its paired Ed25519 directory public key.
 
 For a public deployment, use `Tools/PAIR-CLIENT.cmd` to bake the public Directory URL and key into the distributable `BP1P.html`.
+
+
+---
+
+<div align="center">
+
+**A Fading Blade project**
+
+[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+
+</div>
 
 
 ---

@@ -10,16 +10,6 @@
 
 ---
 
-<div align="center">
-
-**FADING BLADE · SOFTWARE**
-
-[Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BP1P) · [Report an issue](https://github.com/FadingBlade/BP1P/issues)
-
-</div>
-
----
-
 BP1P is a proxy-oriented client + trusted-node stack.
 
 ## What the user gets
